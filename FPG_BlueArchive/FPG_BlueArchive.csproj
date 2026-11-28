@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8DCCF4BC-F2CD-4D6D-9AA4-C4DB5DAD3D91}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FPG_BlueArchive</RootNamespace>
+    <AssemblyName>FPG_BlueArchive</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony" />
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\..\..\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Fixed_Pawn_Generate" />
+    <Reference Include="System">
+      <HintPath>..\..\..\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.IMGUIModule" />
+    <Reference Include="UnityEngine.TextRenderingModule" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BA_BirthHarmony.cs" />
+    <Compile Include="BA_LearningRateFactorHarmony.cs" />
+    <Compile Include="BA_SkillRecordHarmony.cs" />
+    <Compile Include="BA_TraitDefOf.cs" />
+    <Compile Include="BA_WeaponGizmoHarmony.cs" />
+    <Compile Include="BlueArchiveHarmonyStartUp.cs" />
+    <Compile Include="Building_CommsConsole_Patch.cs" />
+    <Compile Include="CompAbilityEffect_AddHediffToSelf.cs" />
+    <Compile Include="CompAbilityEffect_ArtilleryStrike.cs" />
+    <Compile Include="CompAbilityEffect_DamageArea.cs" />
+    <Compile Include="CompAbilityEffect_LaunchProjectileCharges.cs" />
+    <Compile Include="CompAbilityEffect_LaunchProjectileTri.cs" />
+    <Compile Include="CompAbilityEffect_MutsukiEx.cs" />
+    <Compile Include="CompAbilityEffect_Summons.cs" />
+    <Compile Include="CompAbilityEffect_WeaponRequired.cs" />
+    <Compile Include="CompEligma.cs" />
+    <Compile Include="CompForeseeDream.cs" />
+    <Compile Include="CompPawnPowerUp.cs" />
+    <Compile Include="CompProperties_AbilityAddHediffToSelf.cs" />
+    <Compile Include="CompProperties_AbilityArtilleryStrike.cs" />
+    <Compile Include="CompProperties_AbilityDamageArea.cs" />
+    <Compile Include="CompProperties_AbilityLaunchProjectileCharges.cs" />
+    <Compile Include="CompProperties_AbilityLaunchProjectileTri.cs" />
+    <Compile Include="CompProperties_AbilitySummons.cs" />
+    <Compile Include="CompProperties_AbilityWeaponRequired.cs" />
+    <Compile Include="CompProperties_ForeseeDream.cs" />
+    <Compile Include="CompProperties_MutsukiEx.cs" />
+    <Compile Include="CompProperties_PawnPowerUp.cs" />
+    <Compile Include="CompProperties_WeaponCharges.cs" />
+    <Compile Include="CompSummon.cs" />
+    <Compile Include="CompUseEffect_Eligma.cs" />
+    <Compile Include="CompWeaponCharges.cs" />
+    <Compile Include="DebugActions.cs" />
+    <Compile Include="Dialog_EnterCharacterDef.cs" />
+    <Compile Include="Dialog_GachaInterface.cs" />
+    <Compile Include="DropBonus.cs" />
+    <Compile Include="Extensions\PawnExtension.cs" />
+    <Compile Include="FPGDefOf.cs" />
+    <Compile Include="FPG_BuleArchiveUtility.cs" />
+    <Compile Include="GameComponent_FPG_BuleArchive.cs" />
+    <Compile Include="HarmonyStartUp.cs" />
+    <Compile Include="Harmony_PawnPowerUp.cs" />
+    <Compile Include="HediffCompProperties_ConditionalUnclothes.cs" />
+    <Compile Include="HediffComp_ConditionalUnclothes.cs" />
+    <Compile Include="IncidentWorker_DailyBonus.cs" />
+    <Compile Include="InteractionWorker_LittleAngel.cs" />
+    <Compile Include="InteractionWorker_Mesugaki.cs" />
+    <Compile Include="ItemData.cs" />
+    <Compile Include="JobDriver_CallBlueArchiveDialog.cs" />
+    <Compile Include="JobGiver_AIDefendSummoner.cs" />
+    <Compile Include="JobGiver_AIFollowSummoner.cs" />
+    <Compile Include="JobGiver_AIWaitWithSummoner.cs" />
+    <Compile Include="JobGiver_ExitMapFollowSummoner.cs" />
+    <Compile Include="JobGiver_WanderSummoner.cs" />
+    <Compile Include="Misc\GenDrawUtility.cs" />
+    <Compile Include="ModExtension_RandomGrenade.cs" />
+    <Compile Include="ModFixer.cs" />
+    <Compile Include="ModSetting_FPG_BlueArchive.cs" />
+    <Compile Include="Mod_FPG_BlueArchive.cs" />
+    <Compile Include="PawnPowerUpGizmo.cs" />
+    <Compile Include="PawnRenderNodeWorker_StudentHalo.cs" />
+    <Compile Include="Projectile_HolyGrenade.cs" />
+    <Compile Include="Projectile_KoyukiGrenade.cs" />
+    <Compile Include="Projectile_MutsukiEx.cs" />
+    <Compile Include="Projectile_PiercingShot.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="StarStage.cs" />
+    <Compile Include="ThoughtWorker_BA_Bookworm.cs" />
+    <Compile Include="ThoughtWorker_BA_DependentLover.cs" />
+    <Compile Include="ThoughtWorker_BA_DependentLoverPresence.cs" />
+    <Compile Include="ThoughtWorker_BA_Mascot.cs" />
+    <Compile Include="ThoughtWorker_BA_MascotPresence.cs" />
+    <Compile Include="ThoughtWorker_BA_Romanticist.cs" />
+    <Compile Include="ThoughtWorker_BA_RomanticistPresence.cs" />
+    <Compile Include="ThoughtWorker_BA_Sensei.cs" />
+    <Compile Include="ThoughtWorker_BA_SenseiPresence.cs" />
+    <Compile Include="ThoughtWorker_BA_SenseiToStudent.cs" />
+    <Compile Include="ThoughtWorker_FlowerLover.cs" />
+    <Compile Include="WeaponChargesGizmo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
